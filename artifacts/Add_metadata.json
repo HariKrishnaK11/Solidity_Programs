@@ -1,0 +1,70 @@
+{
+	"compiler": {
+		"version": "0.8.31+commit.fd3a2265"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "a",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256",
+						"name": "b",
+						"type": "uint256"
+					}
+				],
+				"name": "add",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"Solidity Basics/Add.sol": "Add"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"Solidity Basics/Add.sol": {
+			"keccak256": "0x1a39d817d4d0c0dc96b7993d4c16a0799c6234cc7ac42ae62422a2648d737910",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://6cbdbc00c5f66bb28e4d6880e4109938326749062a4abf8850e33bfb75a57fbe",
+				"dweb:/ipfs/QmNcXcS1vd3rsGCEuix5XAbZHnmSJC5uZrkniB3jn85f94"
+			]
+		}
+	},
+	"version": 1
+}
